@@ -67,24 +67,30 @@ Na tela principal, você poderá:
   - Quantidade ingerida
   - Observações sobre aceitação ou dificuldades
 
-👤 Cadastro de cuidador
+###👤 Aba Cuidador: Cadastro e integração
 
-- Cada cuidador precisa estar **cadastrado individualmente** no sistema para acessar suas funcionalidades.
-- O cadastro é feito com **nome completo, email e telefone**, e pode ser realizado pelo próprio cuidador ou pelo responsável técnico.
-- Após o cadastro, o cuidador recebe um **email de confirmação** para ativar sua conta e definir sua senha de acesso.
+A aba **Cuidador** é essencial para o funcionamento do sistema. É nela que cada profissional é cadastrado com seus dados pessoais e de contato.
 
-### Por que o cadastro é importante?
+### 📋 Informações cadastradas
 
-- Garante que cada registro seja **associado ao profissional responsável**, promovendo rastreabilidade e segurança.
-- Permite que os cuidadores **visualizem os dados dos colegas de turno**, como:
-  - Nome completo
-  - Telefone para contato
-  - Horários de entrada e saída
-- Facilita a **comunicação entre cuidadores**, especialmente em situações de troca de turno, dúvidas clínicas ou intercorrências.
-- Ajuda o responsável técnico a **organizar a equipe**, acompanhar os registros e oferecer suporte personalizado.
+- Nome completo
+- Email
+- Telefone para contato
+- Turno de trabalho (opcional)
+- Observações adicionais (se necessário)
 
-📱 O cadastro é a porta de entrada para um cuidado mais organizado, colaborativo e eficiente.
+### 🔗 Por que esse cadastro é importante?
 
+- Permite que o cuidador seja **identificado corretamente** em todos os registros feitos nas abas de:
+  - Sinais vitais
+  - Medicamentos
+  - Alimentação
+  - Observações clínicas
+- Garante **rastreabilidade** e segurança dos dados, associando cada entrada ao profissional responsável.
+- Facilita a **comunicação entre colegas**, já que os dados dos cuidadores ficam visíveis para consulta (ex: telefone, nome, horário de entrada/saída).
+- Ajuda o responsável técnico a **organizar a equipe**, acompanhar os registros por profissional e oferecer suporte personalizado.
+
+📌 Sem o cadastro na aba Cuidador, o sistema não permite que o profissional registre informações nas demais abas.
 
 ### 📤 Exportação e Acompanhamento
 - O responsável técnico pode **exportar os dados** para planilhas ou relatórios.
