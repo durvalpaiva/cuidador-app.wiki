@@ -14,7 +14,7 @@ Este guia é voltado para os cuidadores que utilizam o sistema Cuidador App para
 🔐 O sistema utiliza autenticação segura via Supabase, com verificação por email no primeiro acesso.
 
 
-#📝 Registro de informações
+## 📝 Registro de informações
 
 Na tela principal, você poderá:
 
@@ -41,7 +41,7 @@ Na tela principal, você poderá:
 
 📌 Todos os registros são salvos automaticamente e ficam disponíveis para consulta pelo responsável técnico.
 
-📊 Visualização dos dados
+### 📊 Visualização dos dados
 
 - Todos os registros feitos pelos cuidadores são armazenados com segurança na nuvem, garantindo confidencialidade e integridade.
 - A interface permite acompanhar a **evolução clínica** do paciente ao longo do tempo, com visualização organizada por data e tipo de informação.
