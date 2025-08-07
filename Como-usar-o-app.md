@@ -67,7 +67,7 @@ Na tela principal, você poderá:
   - Quantidade ingerida
   - Observações sobre aceitação ou dificuldades
 
-###👤 Aba Cuidador: Cadastro e integração
+### 👤 Aba Cuidador: Cadastro e integração
 
 A aba **Cuidador** é essencial para o funcionamento do sistema. É nela que cada profissional é cadastrado com seus dados pessoais e de contato.
 
